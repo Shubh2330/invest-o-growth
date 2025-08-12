@@ -1,0 +1,19 @@
+# 1. Create a new folder and initialize
+mkdir investogrowth && cd investogrowth
+git init
+
+# 2. Create a README and .gitignore
+echo "# investogrowth" > README.md
+echo "node_modules\n.env\n.DS_Store\n.next\n" > .gitignore
+
+# 3. Create an initial commit
+git add .
+git commit -m "chore: repo init"
+
+# 4a. If you use GitHub web: create a new repo on github.com and copy remote URL, then:
+git remote add origin git@github.com:Shubh2330/investogrowth.git
+git branch -M main
+git push -u origin main
+
+# 4b. OR if you have GitHub CLI:
+gh repo create Shubh2330/investogrowth --public --source=. --remote=origin --push
